@@ -1797,6 +1797,13 @@
         image: 'img/img_empanadas.jpg',
         subcategories: [
           {
+            name: 'Empanadas Combinadas',
+            items: [
+              { name: 'Empanada 1 Contorno', desc: 'Contornos a tu gusto.', price: 2000 },
+              { name: 'Empanada 2 Contornos', desc: 'Contornos a tu gusto.', price: 2500 },
+            ]
+          },
+          {
             name: 'Tradicionales',
             items: [
               { name: 'Carne Mechada', price: 2000 },
@@ -1813,6 +1820,7 @@
             name: 'De la Casa',
             items: [
               { name: 'Tajada Queso', price: 2000 },
+              { name: 'Dominó', desc: 'Caraotas y queso blanco (2 contornos).', price: 2500 },
               { name: 'Pabellón', price: 3000 },
               { name: 'Cordón Bleu', price: 3000 },
               { name: 'Mechada Tajada', price: 2000 },
@@ -2844,8 +2852,8 @@
 
       let max = 0;
       let customList = null;
-      if (name === 'Arepa 1 Contorno' || name === 'Queso Amarillo') max = 1;
-      else if (name === 'Arepa 2 Contornos' || name === 'Desayuno 2 Contornos a Elección' || name === 'Empanada Keto') {
+      if (name === 'Arepa 1 Contorno' || name === 'Empanada 1 Contorno' || name === 'Queso Amarillo') max = 1;
+      else if (name === 'Arepa 2 Contornos' || name === 'Empanada 2 Contornos' || name === 'Desayuno 2 Contornos a Elección' || name === 'Empanada Keto') {
         max = 2;
         if (name === 'Empanada Keto') {
           customList = ['Jamón', 'Queso', 'Pollo', 'Carne', 'Tocino', 'Salame', 'Pepperoni', 'Palta', 'Vienesa', 'Plátano frito'];
